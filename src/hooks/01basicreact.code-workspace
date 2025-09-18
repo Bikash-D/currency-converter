@@ -1,0 +1,26 @@
+{
+	"folders": [
+		{
+			"path": "../../../01basicreact"
+		},
+		{
+			"path": "../../../01vitereact"
+		},
+		{
+			"path": "../../../03tailwindprops"
+		},
+		{
+			"path": "../../../customReact"
+		},
+		{
+			"path": "../../../bgchanger"
+		},
+		{
+			"path": "../../../password generator"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {}
+}

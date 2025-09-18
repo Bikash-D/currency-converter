@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../../../01basicreact"
+		},
+		{
+			"path": "../../../01vitereact"
+		},
+		{
+			"path": "../../../bgchanger"
+		},
+		{
+			"path": "../../../customReact"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {}
+}
